@@ -14,7 +14,15 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 .wrap{max-width:560px;margin:0 auto;padding:0 20px 64px}
-header{padding:44px 0 20px}
+header{padding:36px 0 28px}
+.hero{position:relative;margin:0 -20px;aspect-ratio:9/16;max-height:92vh;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:auto;border-radius:0}
+.hin{position:absolute;left:20px;right:20px;bottom:28px}
+.hero h1{font-size:64px;margin:10px 0 18px}.hero h1 i{color:#d8b77e}
+.by{color:var(--gold);font-size:11px;letter-spacing:.3em}
+.gt{margin:10px 0 18px}
+.igg{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:0 -20px}
+.igg img{aspect-ratio:3/4;border-radius:0}
 .kick{color:var(--gold);font-size:13px;letter-spacing:.04em}
 h1{font:300 52px/1.02 "Cormorant Garamond",Georgia,serif;margin:10px 0 14px;text-wrap:balance}
 h1 i{font-weight:300}
@@ -49,10 +57,11 @@ figcaption{font-size:13px;color:var(--mute);margin-top:8px}
 footer{color:var(--mute);font-size:13px;padding-top:32px}
 </style></head><body>
 <div class="wrap">
+<section class="hero"><img src="cover.webp" alt=""><div class="hin"><div class="kick">Жасмин · пять рилсов · план публикаций</div><h1>Какое<br><i>счастье</i></h1><div class="by">BY VORONIN</div></div></section>
 <header>
-  <div class="kick">Жасмин · пять рилсов</div>
-  <h1>Какое <i>счастье</i></h1>
-  <p class="lead">Подписи ко всем пяти дням. «Скопировать подпись» кладёт текст в буфер вместе с абзацами, дальше просто вставьте его в Инстаграм. Обложки скачиваются с Яндекс Диска.</p>
+  <div class="kick">Лента профиля</div>
+  <h2 class="gt">Как это будет в ленте</h2>
+  <div class="igg"><div><img src="g_o1.webp" alt=""></div><div><img src="g_o2.webp" alt=""></div><div><img src="g_d5.webp" alt=""></div><div><img src="g_d4.webp" alt=""></div><div><img src="g_d3.webp" alt=""></div><div><img src="g_d2.webp" alt=""></div><div><img src="g_p2.webp" alt=""></div><div><img src="g_o3.webp" alt=""></div><div><img src="g_o4.webp" alt=""></div></div>
 </header>
 <nav aria-label="Дни"><a href="#d1">01 Пирог</a><a href="#d2">02 Платье</a><a href="#d3">03 Возвращение</a><a href="#d4">04 Кольцо</a><a href="#d5">05 За столом</a><a href="#sets">Скачать</a></nav>
 <section class="day" id="d1">
